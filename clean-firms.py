@@ -1,5 +1,4 @@
 import pandas as pd
-from datetime import datetime
 
 # read modis data into seperate dataframes
 df_modis_archive = pd.read_csv("data/modis-archive.csv")
@@ -26,11 +25,9 @@ df_all = pd.concat([df_modis_all, df_snpp_all], ignore_index=True).drop_duplicat
 padded_time = df_all["acq_time"].astype(str).str.zfill(4)
 
 # create a new datetime column with date and time together
-df_all["datetime"] = pd.to_datetime(
-    df_all["acq_date"] + " " + padded_time, format="%Y-%m-%d %H%M"
+df_all["overpass_utc"] = pd.to_datetime(
+    df_all["acq_date"] + " " + padded_time, format="%Y-%m-%dT%H:%M:%SZ", utc=True
 )
-df_all["datetime"] = df_all["datetime"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-
 print(df_all.info())
 print(df_all.head(10))
-print(df_all["datetime"])
+print(df_all["overpass_utc"])
