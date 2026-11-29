@@ -9,9 +9,13 @@ df_snpp_archive = pd.read_csv("data/snpp-archive.csv")
 df_snpp_realtime = pd.read_csv("data/snpp-realtime.csv")
 
 # concatenate two dataframes into one
-df_modis_all = pd.concat([df_modis_archive, df_modis_realtime])
+df_modis_all = pd.concat(
+    [df_modis_archive, df_modis_realtime], ignore_index=True
+).drop_duplicates()
 
-df_snpp_all = pd.concat([df_snpp_archive, df_snpp_realtime])
+df_snpp_all = pd.concat(
+    [df_snpp_archive, df_snpp_realtime], ignore_index=True
+).drop_duplicates()
 
 # write the dataframes into files
 df_modis_all.to_csv("data/modis-all.csv", index=False)
