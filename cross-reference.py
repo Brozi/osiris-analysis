@@ -9,10 +9,10 @@ firms["available_utc"] = firms["overpass_utc"] + pd.Timedelta(hours=3)
 
 # Filter out low confidence industrial false alarms
 
-if firms["confidence"].dtype == "object":
-    firms = firms[firms["confidence"].isin(["n", "h"])]
-else:
-    firms = firms[pd.to_numeric(firms["confidence"], errors="coerce") >= 50]
+confidence_text = firms["confidence"].astype(str).str.strip().str.lower()
+confidence_numeric = pd.to_numeric(firms["confidence"], errors="coerce")
+
+firms = firms[confidence_text.isin(["h", "m"]) | (confidence_numeric >= 50)]
 
 # Haversie distance helper (meters)
 
