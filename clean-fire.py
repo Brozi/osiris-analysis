@@ -29,4 +29,5 @@ df["search_end"] = df["first_disclosure_utc"].fillna(df["event_start_utc"]).fill
     fallback_date + pd.Timedelta(hours=24)
 ) + pd.Timedelta(hours=24)
 
-df["max_dist_m"] = df["site_radius_m"] + df["loc_precision"] + 188
+# Effective search radius - site footprint + GPS precision + half VIIRS pixel (188m)
+df["max_dist_m"] = df["site_radius_m"] + df["loc_precision_m"] + 188

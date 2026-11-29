@@ -38,3 +38,5 @@ df_all["overpass_iso"] = df_all["overpass_utc"].dt.strftime("%Y-%m-%dT%H:%M:%SZ"
 print(df_all.info())
 print(df_all.head(10))
 print(df_all["overpass_iso"])
+
+df_all.to_csv("data/all-firms.csv", index=False)
