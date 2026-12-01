@@ -1,4 +1,12 @@
+from pathlib import Path
+
 import pandas as pd
+
+viirs_files = Path("./data").glob("viirs*.csv")
+
+df_viirs_all = pd.concat(
+    (pd.read_csv(f).assign(source_file=f.stem) for f in viirs_files), ignore_index=True
+)
 
 # read modis data into seperate dataframes
 df_modis_archive = pd.read_csv("data/modis-archive.csv")
@@ -18,12 +26,15 @@ df_snpp_all = pd.concat(
 ).drop_duplicates()
 
 # write the dataframes into files
+df_viirs_all.to_csv("data/viirs-all.csv", index=False)
 df_modis_all.to_csv("data/modis-all.csv", index=False)
 df_snpp_all.to_csv("data/snpp-all.csv", index=False)
 
 # concatenate the different satellite df's
 # into a single master df
-df_all = pd.concat([df_modis_all, df_snpp_all], ignore_index=True).drop_duplicates()
+df_all = pd.concat(
+    [df_modis_all, df_snpp_all, df_viirs_all], ignore_index=True
+).drop_duplicates()
 
 # pad time with leading zeros
 padded_time = df_all["acq_time"].astype(str).str.zfill(4)
