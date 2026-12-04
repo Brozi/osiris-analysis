@@ -12,17 +12,17 @@ sources:
 
   gios_air_quality:
     adapter: osiris_analysis.sources.gios_air_quality
-    description: "GIOŚ — stacje jakości powietrza (archiwum)."
-    time_zone_policy: "CET_year_round_assumption_verified_in_etap3"
+    description: "GIOŚ — archiwum stacji w 25 km od polskich zdarzeń."
+    time_zone_policy: "UTC+01_year_round"
     cluster: ares
-    status: stub
+    status: analyzed
 
   eea_air_quality:
     adapter: osiris_analysis.sources.eea_air_quality
-    description: "EEA / krajowe API powietrza (DE, RO)."
-    time_zone_policy: "per_station_metadata"
+    description: "EEA dla Baruth (Luckenwalde, UBA). Rumunia bez współrzędnych stacji w tej turze."
+    time_zone_policy: "UTC+01_for_hourly_DEBB109"
     cluster: ares
-    status: stub
+    status: partial
 
   seviri:
     adapter: osiris_analysis.sources.seviri
