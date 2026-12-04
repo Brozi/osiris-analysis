@@ -112,20 +112,25 @@ Szczegóły per zdarzenie: `config/historical_events.yaml` (bez wymyślania wart
 ```
 config/historical_events.yaml
 config/sources.yaml
+config/storage.yaml     # ścieżki Cyfronet PLGrid
 src/osiris_analysis/
   models/event.py
   models/observation.py
   taxonomy.py
+  storage.py            # resolve ścieżek na /net/pr2/...
   sources/*.py          # adapters (stubs)
   matching/temporal.py, spatial.py, entity_linking.py
   analysis/             # stubs Etap 7+
 docs/historical_multisource_experiment/
-data/manifests/         # checksums, manifesty pobrania (puste → Etap 2+)
-data/raw/               # surowe (gitignore później)
-data/interim/, data/processed/
-results/, reports/
+data/manifests/README.md  # konwencja; realne manifesty na Aresie
+results/, reports/       # placeholdery w Git; artefakty na storage zespołu
 tests/
 ```
+
+**Dane eksperymentalne (poza benchmarkiem FIRMS w repo):** katalog projektu na storage zespołu  
+`/net/pr2/projects/plgrid/plggziolko/osiris-analysis/` (`raw`, `interim`, `processed`, `manifests`, `results`, `reports/figures`).  
+Laptop nie montuje `/net` — pobieranie i analiza przez **Ares** (SLURM); synchronizacja z laptopa przez `ssh athena` / `ssh ares`.  
+Nadpisanie ścieżki: zmienna `OSIRIS_CYFRONET_DATA_ROOT` (testy, dev).
 
 Istniejące skrypty FIRMS **pozostają w korzeniu**; adapter `sources/firms.py` tylko odwołuje się do `data/all-firms.csv` i statusów taksonomii.
 

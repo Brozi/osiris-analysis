@@ -1,0 +1,33 @@
+# Lokalizacja danych eksperymentu (nie w Git).
+# Surowe pliki, interim, processed, manifesty i wyniki trafiają na storage zespołu PLGrid.
+
+schema_version: 1
+
+cyfronet:
+  team_login: plgbziolko
+  team_group: plggziolko
+  ssh_hosts:
+    login_cpu: ares          # zadania SLURM na Aresie
+    login_sync: athena       # rsync/ssh z laptopa (opcjonalnie)
+  project_root: /net/pr2/projects/plgrid/plggziolko/osiris-analysis
+
+directories:
+  raw: raw
+  interim: interim
+  processed: processed
+  manifests: manifests
+  results: results
+  reports: reports
+  figures: reports/figures
+
+# Ścieżki względem root repozytorium — tylko małe metadane / CSV benchmarków (FIRMS baseline).
+repo_allowed_data:
+  - data/fire-events.csv
+  - data/fire-assets.csv
+  - data/fire-events-assets.csv
+  - data/manifests/README.md
+
+policy:
+  no_secrets_in_storage: true
+  no_large_downloads_in_git: true
+  manifest_sha256_required: true

@@ -5,3 +5,12 @@
 [data/fire-assets.csv](data/fire-assets.csv) - List of company assets where a fire has happened before.  
 [data/fire-events.csv](data/fire-events.csv) - Data regarding past fires (date, time etc).  
 [data/public-company-large-assets.csv](data/public-company-large-assets.csv) - List of companies to watch for fires
+
+## Eksperyment wieloźródłowy (gałąź `BZ`)
+
+Konfiguracja 10 zdarzeń: [config/historical_events.yaml](config/historical_events.yaml).  
+Audyt Etapu 1: [docs/historical_multisource_experiment/audit.md](docs/historical_multisource_experiment/audit.md).
+
+**Storage danych (Cyfronet, zespół `plggziolko`):**  
+`/net/pr2/projects/plgrid/plggziolko/osiris-analysis/` — surowe pliki, interim, processed, manifesty, wyniki.  
+Szczegóły: [config/storage.yaml](config/storage.yaml). Duże pobrania nie trafiają do Git.
