@@ -1,5 +1,11 @@
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+
+from clean_firms import clean_firms
+
+all_firms_path = Path("data/all-firms.csv")
 
 fire = pd.read_csv("data/fire-events-assets.csv")
 
@@ -7,7 +13,11 @@ for col in ["event_start_utc", "first_disclosure_utc", "search_start", "search_e
     if col in fire.columns:
         fire[col] = pd.to_datetime(fire[col], utc=True)
 
-firms = pd.read_csv("data/all-firms.csv", dtype={"version": "string"})
+# check whether all-firms exists. If not, generate it
+if not all_firms_path.exists():
+    firms = clean_firms()
+else:
+    firms = pd.read_csv("data/all-firms.csv", dtype={"version": "string"})
 
 firms["overpass_utc"] = pd.to_datetime(firms["overpass_utc"], utc=True)
 
