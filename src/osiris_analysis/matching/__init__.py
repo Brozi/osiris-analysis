@@ -1,0 +1,1 @@
+"""Dopasowanie czasowe, przestrzenne i encji (stuby Etap 1)."""

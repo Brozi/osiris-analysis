@@ -1,0 +1,245 @@
+# Ujednolicone zdarzenia historyczne (Etap 1).
+# Wartości wyłącznie z data/fire-events.csv, fire-assets.csv i jawnych notatek w disclosure_source.
+# ISO-8601 UTC z sufiksem Z lub null. Puste pola = nieznane.
+
+schema_version: 1
+
+events:
+  - event_id: "2024-05-12-mirbud-marywilska44"
+    asset_id: "mirbud-marywilska44"
+    company: "MIRBUD"
+    ticker: "MRB"
+    asset_name: "Centrum Handlowe Marywilska 44"
+    latitude: 52.3211
+    longitude: 21.0097
+    event_start_utc: "2024-05-12T01:30:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: "2024-05-12T19:59:00Z"
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: "first_espi_utc z fire-events.first_disclosure_utc (disclosure_source=ESPI)."
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2025-07-20-anser-sochaczew"
+    asset_id: "anser-sochaczew"
+    company: "Anser"
+    ticker: null
+    asset_name: "Zakład chemiczny i magazyn Sochaczew"
+    latitude: 52.202
+    longitude: 20.2
+    event_start_utc: "2025-07-20T12:15:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: null
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: "Przypadek techniczny; brak emitenta giełdowego — nie benchmark ESPI lead-time."
+    benchmark:
+      include_in_espi_lead_time: false
+
+  - event_id: "2023-08-20-debica-factory"
+    asset_id: "debica-factory"
+    company: "Firma Oponiarska Dębica"
+    ticker: "DBC"
+    asset_name: "Fabryka opon Dębica"
+    latitude: 50.044
+    longitude: 21.388
+    event_start_utc: "2023-08-20T20:00:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: null
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: "Brak first_disclosure w fire-events.csv."
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2022-10-20-tarczynski-ujezdziec"
+    asset_id: "tarczynski-ujezdziec"
+    company: "Tarczyński"
+    ticker: "TAR"
+    asset_name: "Zakład produkcyjny Ujeździec Mały"
+    latitude: 51.427
+    longitude: 17.103
+    event_start_utc: "2022-10-20T13:36:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: "2022-10-21T06:58:00Z"
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: "first_espi_utc z first_disclosure_utc (ESPI)."
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2019-01-04-pfleiderer-baruth"
+    asset_id: "pfleiderer-baruth"
+    company: "Pfleiderer Group"
+    ticker: "PFL"
+    asset_name: "Fabryka MDF/HDF Baruth"
+    latitude: 52.075603
+    longitude: 13.515886
+    event_start_utc: "2019-01-04T22:38:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: null
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: "Niemcy; brak first_disclosure w CSV."
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2025-06-18-wielton-wielun"
+    asset_id: "wielton-wielun-z1"
+    company: "Wielton"
+    ticker: "WLT"
+    asset_name: "Zakład nr 1 Wieluń"
+    latitude: 51.233
+    longitude: 18.5846
+    event_start_utc: "2025-06-17T22:41:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: "2025-06-18T08:40:00Z"
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: "event_id zawiera datę 2025-06-18; event_start_utc w CSV to 2025-06-17T22:41:00Z."
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2026-02-27-agromet-luban"
+    asset_id: "agromet-luban"
+    company: "Hydrotor"
+    ticker: "HDR"
+    asset_name: "Agromet ZEHS Lubań - malarnia"
+    latitude: 51.122
+    longitude: 15.277
+    event_start_utc: "2026-02-27T17:20:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: null
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: >-
+      first_disclosure w CSV: 2026-02-27T19:01:00Z, disclosure_source=eLuban.pl (nie ESPI).
+      first_espi_utc pozostaje null do weryfikacji w Etapie 2.
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2017-11-09-amica-wronki"
+    asset_id: "amica-wronki"
+    company: "Amica"
+    ticker: "AMC"
+    asset_name: "Zakład i magazyny Amica Wronki"
+    latitude: 52.709
+    longitude: 16.389
+    event_start_utc: null
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: null
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: date
+    notes: >-
+      Brak event_start_utc w CSV; data z event_id 2017-11-09.
+      disclosure_source=Moje Wronki (lokalne), bez znacznika ESPI w CSV.
+      clean-fire używa okna względem daty z event_id.
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2020-07-21-stelmet-zielona-gora"
+    asset_id: "stelmet-zielona-gora"
+    company: "Stelmet"
+    ticker: "STL"
+    asset_name: "Zakład produkcyjny Zielona Góra"
+    latitude: 51.959
+    longitude: 15.553
+    event_start_utc: "2020-07-21T19:00:00Z"
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: null
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: datetime
+    notes: >-
+      first_disclosure 2020-07-21T19:27:43Z, disclosure_source=NewsLubuski.pl (media, nie ESPI).
+    benchmark:
+      include_in_espi_lead_time: true
+
+  - event_id: "2025-06-29-lpp-bucharest-west"
+    asset_id: "lpp-ctpark-buw-lpp"
+    company: "LPP"
+    ticker: "LPP"
+    asset_name: "Centrum dystrybucyjne LPP, CTPark Bucharest West"
+    latitude: 44.47552
+    longitude: 25.81792
+    event_start_utc: null
+    event_end_utc: null
+    containment_utc: null
+    first_local_text_utc: null
+    first_official_psp_utc: null
+    first_national_media_utc: null
+    first_company_web_utc: null
+    first_espi_utc: "2025-06-30T14:28:40Z"
+    fire_type: null
+    indoor_outdoor: null
+    roof_breached: null
+    event_time_precision: date
+    notes: >-
+      Brak event_start_utc w CSV.
+      first_disclosure_utc 2025-06-30T05:45:00Z oznacza Bankier/media;
+      first_espi_utc wyciągnięte jawnie z disclosure_source (ESPI 2025-06-30T14:28:40Z).
+    benchmark:
+      include_in_espi_lead_time: true

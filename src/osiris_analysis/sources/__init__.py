@@ -1,0 +1,1 @@
+"""Source adapters (skeleton implementations)."""
