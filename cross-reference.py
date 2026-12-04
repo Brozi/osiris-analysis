@@ -87,4 +87,7 @@ for _, event in fire.iterrows():
         }
     )
 summary = pd.DataFrame(results)
+
+summary.to_csv("out/results.csv", index=False)
+
 print(summary.to_string(index=False))
