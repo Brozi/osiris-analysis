@@ -1,0 +1,55 @@
+# Metadane źródeł (Etap 1 — szkielet; szczegóły w kolejnych etapach).
+
+schema_version: 1
+
+sources:
+  text_local:
+    adapter: osiris_analysis.sources.text_local
+    description: "Lokalne PSP/OSP, portale gmin, urzędy — tekst."
+    time_zone_policy: "per_source_documented"
+    cluster: null
+    status: stub
+
+  gios_air_quality:
+    adapter: osiris_analysis.sources.gios_air_quality
+    description: "GIOŚ — stacje jakości powietrza (archiwum)."
+    time_zone_policy: "CET_year_round_assumption_verified_in_etap3"
+    cluster: ares
+    status: stub
+
+  eea_air_quality:
+    adapter: osiris_analysis.sources.eea_air_quality
+    description: "EEA / krajowe API powietrza (DE, RO)."
+    time_zone_policy: "per_station_metadata"
+    cluster: ares
+    status: stub
+
+  seviri:
+    adapter: osiris_analysis.sources.seviri
+    description: "Meteosat SEVIRI FRP (EUMETSAT)."
+    time_zone_policy: UTC
+    cluster: ares
+    status: stub
+
+  mtg_fci:
+    adapter: osiris_analysis.sources.mtg_fci
+    description: "MTG FCI fire products."
+    time_zone_policy: UTC
+    availability_note: "Tylko dla dat z udostępnionym produktem."
+    cluster: ares
+    status: stub
+
+  sentinel3_slstr:
+    adapter: osiris_analysis.sources.sentinel3_slstr
+    description: "Sentinel-3 SLSTR active fire / FRP."
+    time_zone_policy: UTC
+    cluster: ares
+    status: stub
+
+  firms:
+    adapter: osiris_analysis.sources.firms
+    description: "NASA FIRMS baseline (MODIS/VIIRS/SNPP w data/all-firms.csv)."
+    time_zone_policy: UTC
+    local_path: data/all-firms.csv
+    cluster: null
+    status: reference_adapter_stub
