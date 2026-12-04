@@ -1,0 +1,11 @@
+event_id,company,status,lead_time_hours,overpass_utc,available_utc,first_disclosure_utc,min_dist_m,frp_mw
+2025-06-29-lpp-bucharest-west,LPP,MISSED_BY_SATELLITE,,,,,,
+2023-08-20-debica-factory,Firma Oponiarska Dębica,MISSED_BY_SATELLITE,,,,,,
+2022-10-20-tarczynski-ujezdziec,Tarczyński,MISSED_BY_SATELLITE,,,,,,
+2019-01-04-pfleiderer-baruth,Pfleiderer Group,MISSED_BY_SATELLITE,,,,,,
+2025-06-18-wielton-wielun,Wielton,MISSED_BY_SATELLITE,,,,,,
+2026-02-27-agromet-luban,Hydrotor,MISSED_BY_SATELLITE,,,,,,
+2017-11-09-amica-wronki,Amica,MISSED_BY_SATELLITE,,,,,,
+2020-07-21-stelmet-zielona-gora,Stelmet,MISSED_BY_SATELLITE,,,,,,
+2025-07-20-anser-sochaczew,Anser,DETECTED_NO_DISCLOSURE_TIMESTAMP,,2025-07-20 12:27:00+00:00,2025-07-20 15:27:00+00:00,,216.0,10.05
+2024-05-12-mirbud-marywilska44,MIRBUD,BEAT_DISCLOSURE,15.37,2024-05-12 01:37:00+00:00,2024-05-12 04:37:00+00:00,2024-05-12 19:59:00+00:00,90.5,13.77
