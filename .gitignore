@@ -221,3 +221,6 @@ __marimo__/
 
 .stubs/*
 stubs/
+
+# Data I dont want add to git 
+data/all-firms.csv
