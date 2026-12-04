@@ -224,3 +224,6 @@ stubs/
 
 # Data I dont want add to git 
 data/all-firms.csv
+
+data/s3_frp
+data/s3_frp/*
