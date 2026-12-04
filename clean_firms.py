@@ -4,7 +4,11 @@ import pandas as pd
 
 
 def clean_firms():
-    viirs_files = Path("./data").glob("viirs*.csv")
+    viirs_files = [
+        file
+        for file in Path("./data").glob("viirs*.csv")
+        if file.name != "viirs-all.csv"
+    ]
 
     df_viirs_all = pd.concat(
         (pd.read_csv(f).assign(source_file=f.stem) for f in viirs_files),
