@@ -1,7 +1,10 @@
-# Manifesty pobrania
+# Manifesty pobrania (metadane w repo)
 
-W Etapie 2+ każdy fetch na Ares zapisuje tu:
+Manifesty z checksumami i zakresem czasu żyją na storage zespołu:
 
-- `manifest_<source>_<event_id>.json` (ścieżki, zakres czasu, SHA-256 plików w `data/raw/`)
+`/net/pr2/projects/plgrid/plggziolko/osiris-analysis/manifests/`
 
-Etap 1: katalog pusty (tylko ten README).
+Surowe pliki: `.../raw/<source_family>/<event_id>/...`
+
+Ten katalog w Git służy tylko do opisu konwencji. W Etapie 2+ każdy job na **Aresie** zapisuje manifest JSON
+z polami: źródło, `event_id`, ścieżki absolutne na `/net/pr2/...`, SHA-256, `retrieved_utc`.
