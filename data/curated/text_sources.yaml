@@ -1,0 +1,346 @@
+# Ręcznie sprawdzone źródła tekstowe dla 10 zdarzeń (Etap 2).
+# Brak godziny = pole puste. Nie uzupełniać północy.
+# retrieved_utc dotyczy tej kwerendy, nie archiwum HTML.
+
+schema_version: 1
+retrieved_utc: "2026-12-04T21:30:00Z"
+
+sources:
+  - source_id: marywilska-wp-20240512
+    event_id: "2024-05-12-mirbud-marywilska44"
+    tier: national_media
+    publisher: Wirtualna Polska
+    title: "Pożar Marywilskiej 44. Jest komunikat policji"
+    url: "https://wiadomosci.wp.pl/pozar-marywilskiej-44-jest-komunikat-policji-7026687195478528a"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2024-05-12T09:44:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: false
+    attribution_basis: "Nazwa centrum Marywilska 44 i alarm PSP o 3:30. W sprawdzonym tekście nie ma nazwy Mirbud."
+    notes: "Godzina 09:44 jest czasem publikacji artykułu. 3:30 to czas alarmu, nie publikacji PSP."
+
+  - source_id: marywilska-bi-20240512
+    event_id: "2024-05-12-mirbud-marywilska44"
+    tier: national_media
+    publisher: Business Insider Polska
+    title: "Co dalej z halą przy Marywilskiej? Mamy deklarację od inwestora"
+    url: "https://businessinsider.com.pl/wiadomosci/co-dalej-z-hala-przy-marywilskiej-mamy-deklaracje-od-inwestora/k3slx2s"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: last_modified
+    modified_local: "2024-05-12T14:28:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Tekst mówi, że obiekt należy do grupy Mirbud, i cytuje Pawła Brugera z Mirbudu."
+    notes: "Na stronie widać aktualizację 14:28, bez osobnej godziny pierwszej publikacji. To górna granica, nie lead time."
+
+  - source_id: marywilska-espi-20240512
+    event_id: "2024-05-12-mirbud-marywilska44"
+    tier: espi
+    publisher: ESPI / fire-events.csv
+    title: "Komunikat MIRBUD po pożarze Marywilskiej 44"
+    url: ""
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2024-05-12T21:59:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Emitent MIRBUD, aktywo Marywilska 44."
+    notes: "21:59 czasu lokalnego jest zegarem z audytowanego fire-events.csv. W etapie 2 nie pobierano ponownie węzła ESPI."
+
+  - source_id: anser-onet-20250720
+    event_id: "2025-07-20-anser-sochaczew"
+    tier: national_media
+    publisher: Onet
+    title: "Pożar w Sochaczewie. Płonie magazyn zakładu chemicznego"
+    url: "https://wiadomosci.onet.pl/warszawa/pozar-w-sochaczewie-plonie-magazyn-zakladu-chemicznego/j2vpbj1"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2025-07-20T16:07:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: false
+    attribution_basis: "ul. Kościńskiego, namiotowa hala magazynowa producenta farb. Słowo Anser nie pada w sprawdzonym tekście."
+    notes: "Anser nie jest emitentem GPW. Rekord nie wchodzi do licznika ESPI."
+
+  - source_id: anser-esochaczew-20250721
+    event_id: "2025-07-20-anser-sochaczew"
+    tier: local_media
+    publisher: e-sochaczew.pl
+    title: "Pożar magazynu firmy Anser w Sochaczewie — aktualizacja"
+    url: "https://e-sochaczew.pl/artykul/splonal-magazyn-farb-n1757809"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: last_modified
+    modified_local: "2025-07-21T09:30:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: false
+    attribution_basis: "Firma Anser, ul. Kościńskiego, pożar 20 lipca o 14:15."
+    notes: "14:15 to czas zdarzenia podany w tekście. 09:30 następnego dnia jest oznaczone jako aktualizacja."
+
+  - source_id: debica-rmf-20230820
+    event_id: "2023-08-20-debica-factory"
+    tier: regional_media
+    publisher: RMF24
+    title: "Duży pożar w zakładzie produkującym opony w Dębicy"
+    url: "https://www.rmf24.pl/regiony/rzeszow/news-duzy-pozar-w-zakladzie-produkujacym-opony-w-debicy-nagranie,nId,6974812"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2023-08-20T22:55:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Zakład opon w Dębicy; Urszula Korzec z działu komunikacji firmy potwierdza wstrzymanie produkcji opon osobowych."
+    notes: "Rzecznik PSP podaje wpływ zgłoszenia około godziny 22. To czas zdarzenia, nie osobna publikacja PSP."
+
+  - source_id: debica-company-web-20230821
+    event_id: "2023-08-20-debica-factory"
+    tier: company_web
+    publisher: debica.com.pl
+    title: "Pożar w fabryce w Dębicy"
+    url: "https://www.debica.com.pl/pozar_w_fabryce_w_debicy"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: date_only
+    published_local: "2023-08-21"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Komunikat Firmy Oponiarskiej Dębica S.A. o pożarze wydziału wulkanizacji 20 sierpnia."
+    notes: "Na stronie jest data 21.08.2023, bez godziny. To nie jest raport ESPI."
+
+  - source_id: debica-espi-24-2023
+    event_id: "2023-08-20-debica-factory"
+    tier: espi
+    publisher: Firma Oponiarska Dębica / autoEXPERT
+    title: "RB 24/2023 Wstępne informacje nt. skutków pożaru"
+    url: "https://www.debica.com.pl/relacje-inwestorskie/raporty"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: date_inferred
+    published_local: "2023-08-21"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Lista raportów spółki zawiera RB 24/2023. autoEXPERT z 22.08.2023 pisze, że raport ukazał się poprzedniego dnia."
+    notes: "Brak godziny z systemu ESPI. Data jest wtórna (słowo „wczoraj”), dlatego nie ma lead time w minutach."
+
+  - source_id: tarczynski-wyborcza-20221020
+    event_id: "2022-10-20-tarczynski-ujezdziec"
+    tier: regional_media
+    publisher: Gazeta Wyborcza Wrocław
+    title: "Pożar zakładów mięsnych firmy Tarczyński"
+    url: "https://wroclaw.wyborcza.pl/wroclaw/7,35771,29052199,pozar-zakladow-miesnych-firmy-tarczynski-gasi-go-ponad-100.html"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2022-10-20T20:07:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Zakład Tarczyński w Ujeźdźcu Małym. Tekst podaje zgłoszenie straży o 15:36."
+    notes: "15:36 to czas alarmu. 20:07 to czas publikacji artykułu."
+
+  - source_id: tarczynski-espi-10-2022
+    event_id: "2022-10-20-tarczynski-ujezdziec"
+    tier: espi
+    publisher: Tarczyński IR
+    title: "RB 10/2022 Pożar w zakładzie spółki"
+    url: "https://relacje-inwestorskie.grupatarczynski.pl/raporty-biezace/"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2022-10-21T09:05:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Tabela raportów bieżących spółki: 21.10.2022 / 09:05, numer 10/2022."
+    notes: "fire-events.csv ma 2022-10-21T06:58:00Z (08:58 czasu lokalnego). Użyty jest zegar tabeli IR, 09:05. Różnica 7 minut nie zmienia kolejności wobec Wyborczej."
+
+  - source_id: pfleiderer-maz-20190107
+    event_id: "2019-01-04-pfleiderer-baruth"
+    tier: local_media
+    publisher: MAZ
+    title: "Brand im Trockenturm bei Pfleiderer"
+    url: "https://www.maz-online.de/lokales/teltow-flaeming/brand-im-trockenturm-bei-pfleiderer-JRIGPPN2ZK5IHKD6YO2GG56IAA.html"
+    language: de
+    timezone: Europe/Berlin
+    timestamp_quality: publication_minute
+    published_local: "2019-01-07T18:15:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Pfleiderer-Werk Baruth, rzecznik Stefan Göldner. Alarm w piątek o 23:38."
+    notes: "23:38 i koniec akcji 6:45 są czasem zdarzenia. Nie znaleziono raportu ESPI z godziną publikacji."
+
+  - source_id: wielton-info-20250618
+    event_id: "2025-06-18-wielton-wielun"
+    tier: local_media
+    publisher: INFO Wieluń
+    title: "Wieluń: Duży pożar w hali Wieltonu"
+    url: "https://info.wielun.pl/2025/06/18/wielun-duzy-pozar-w-hali-wieltonu-w-akcji-az-15-zastepow-strazy-pozarnej/"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: date_only
+    published_local: "2025-06-18"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Zakład Wielton przy ul. Fabrycznej. Cytowany oficer PSP podaje zgłoszenie o 0:41."
+    notes: "Data artykułu to 18 czerwca 2025, bez godziny publikacji. Nie da się powiedzieć, czy tekst wyszedł przed ESPI o 10:40."
+
+  - source_id: wielton-espi-26-2025
+    event_id: "2025-06-18-wielton-wielun"
+    tier: espi
+    publisher: Puls Biznesu
+    title: "WIELTON S.A.: Pożar części hali zakładu Spółki w Wieluniu"
+    url: "https://www.pb.pl/gielda/wielton-s-a-pozar-czesci-hali-zakladu-spolki-w-wieluniu-8963106"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2025-06-18T10:40:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Raport bieżący 26/2025, publikacja 2025-06-18 10:40. Zakład nr 1, ul. Fabryczna."
+    notes: "Zgadza się z first_espi_utc już zapisanym w historical_events.yaml."
+
+  - source_id: agromet-eluban-20260227
+    event_id: "2026-02-27-agromet-luban"
+    tier: local_media
+    publisher: eLuban.pl
+    title: "Pożar w zakładzie Agromet ZEHS Lubań"
+    url: "https://www.eluban.pl/artykul/36497,pozar-w-zakladzie-agromet-zehs-luban"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2026-02-27T20:01:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: false
+    attribution_basis: "Zakład Agromet ZEHS w Lubaniu, komora lakiernicza. W tekście nie ma nazwy Hydrotor."
+    notes: "Tekst podaje interwencję kwadrans przed 19. Raport spółki podaje ok. 18:20. To dwa różne czasy zdarzenia; żaden nie jest czasem publikacji."
+
+  - source_id: agromet-espi-2-2026
+    event_id: "2026-02-27-agromet-luban"
+    tier: espi
+    publisher: Bankier.pl / Puls Biznesu
+    title: "HYDROTOR RB 2/2026 Pożar budynku malarni Agromet ZEHS Lubań"
+    url: "https://www.bankier.pl/wiadomosc/HYDROTOR-Pozar-budynku-malarni-w-spolce-zaleznej-Agromet-ZEHS-Luban-S-A-9091515.html"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: minute_conflict
+    published_local: "2026-03-02T14:33:00"
+    alternate_published_local: "2026-03-02T15:28:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Raport Hydrotor nazywa spółkę zależną Agromet ZEHS Lubań S.A."
+    notes: "Bankier i Puls Biznesu podają 14:33. Parkiet podaje 15:28 (https://www.parkiet.com/komunikaty-espi/art43899281-przedsiebiorstwo-hydrauliki-silowej-hydrotor-sa-pozar-budynku-malarni-w-spolce-zaleznej-agromet-zehs-luban-s-a). Minuta jest rozbieżna, więc nie ma lead time. eLuban jest wcześniejszy od obu zegarów."
+
+  - source_id: amica-mojewronki-20171109
+    event_id: "2017-11-09-amica-wronki"
+    tier: local_media
+    publisher: Moje Wronki
+    title: "Pożar magazynu Amiki"
+    url: "https://mojewronki.pl/2017/11/pozar-magazynu-amiki/"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: date_only
+    published_local: "2017-11-09"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Fabryka Amica we Wronkach, magazyn odpadów kartonowych pod wiatą, czwartkowa noc."
+    notes: "Data 9 listopada 2017 bez godziny. „Czwartkowa noc” nie dostaje sztucznego event_start_utc. Nie znaleziono ESPI."
+
+  - source_id: stelmet-newslubuski-20200721
+    event_id: "2020-07-21-stelmet-zielona-gora"
+    tier: local_media
+    publisher: NewsLubuski.pl
+    title: "Pożar w zielonogórskiej fabryce Stelmet"
+    url: "https://newslubuski.pl/interwencje/8900-pozar-w-zielonogorskiej-fabryce-stelmet-ogien-pojawil-sie-w-silosie.html"
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: date_only
+    published_local: "2020-07-21"
+    modified_local: "2024-12-23"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Zakład Stelmet w Zielonej Górze, silos trocin. Zgłoszenie po godzinie 21:00."
+    notes: "Strona pokazuje 21-07-2020 i 23-12-2024. Drugiej daty nie traktujemy jako publikacji. Godzina 19:27:43 z CSV nie występuje na stronie i nie jest używana. Nie znaleziono ESPI."
+
+  - source_id: lpp-gandul-20250629
+    event_id: "2025-06-29-lpp-bucharest-west"
+    tier: national_media
+    publisher: Gândul
+    title: "Incendiu pe A1. CTPark Bucharest West, mistuit de flăcări"
+    url: "https://www.gandul.ro/actualitate/incediu-pe-a1-ctpark-bucharest-west-mistuit-de-flacari-nu-exista-victime-20561588"
+    language: ro
+    timezone: Europe/Bucharest
+    timestamp_quality: publication_minute
+    published_local: "2025-06-29T17:56:00"
+    modified_local: "2025-06-29T20:06:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: false
+    attribution_basis: "CTPark Bucharest West, A1 km 23. Sprawdzony tytuł, lead i cytat CTP nie nazywają LPP."
+    notes: "17:56 to publikacja, 20:06 to aktualizacja. Link do parku nie jest linkiem do emitenta LPP. Brak godziny początku ognia, event_start_utc zostaje puste."
+
+  - source_id: lpp-economica-isu-20250629
+    event_id: "2025-06-29-lpp-bucharest-west"
+    tier: national_media
+    publisher: Economica.net
+    title: "Incendiu la un depozit logistic de lângă București"
+    url: "https://www.economica.net/incendiu-la-un-depozit-logistic-de-langa-bucuresti-unde-se-afla-cutii-cu-haine-si-incaltaminte-pompierii-intervin-pentru-stingerea-focului_849909.html"
+    language: ro
+    timezone: Europe/Bucharest
+    timestamp_quality: publication_minute
+    published_local: "2025-06-29T18:08:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: false
+    attribution_basis: "Depesza AGERPRES: hala parku logistycznego, A1 km 23, kartony z odzieżą i obuwiem. ISU Giurgiu."
+    notes: "Pierwsza depesza na tej stronie nie nazywa LPP. Nazwa emitenta pojawia się dopiero w aktualizacji 18:11, zapisanej osobno."
+
+  - source_id: lpp-economica-lpp-20250629
+    event_id: "2025-06-29-lpp-bucharest-west"
+    tier: national_media
+    publisher: Economica.net
+    title: "Incendiu la depozitul retailerului LPP"
+    url: "https://www.economica.net/incendiu-la-un-depozit-logistic-de-langa-bucuresti-unde-se-afla-cutii-cu-haine-si-incaltaminte-pompierii-intervin-pentru-stingerea-focului_849909.html"
+    language: ro
+    timezone: Europe/Bucharest
+    timestamp_quality: publication_minute
+    published_local: "2025-06-29T18:11:00"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Oznaczenie UPDATE 18:11: depozyt retailerului LPP (Sinsay, Mohito, Reserved) w parku CTP."
+    notes: "18:11 jest czasem dopisania zdania o LPP, nie czasem pierwszej depeszy o pożarze (18:08)."
+
+  - source_id: lpp-espi-12-2025
+    event_id: "2025-06-29-lpp-bucharest-west"
+    tier: espi
+    publisher: ESPI / fire-events.csv
+    title: "LPP raport bieżący o pożarze w CTPark Bucharest West"
+    url: ""
+    language: pl
+    timezone: Europe/Warsaw
+    timestamp_quality: publication_minute
+    published_local: "2025-06-30T16:28:40"
+    identifies_event: true
+    identifies_asset: true
+    identifies_issuer: true
+    attribution_basis: "Emitent LPP. Czas 16:28:40 czasu lokalnego jest zegarem już zapisanym jako first_espi_utc."
+    notes: "W etapie 2 nie pobierano ponownie węzła ESPI. Sekundy pochodzą z audytowanego CSV."

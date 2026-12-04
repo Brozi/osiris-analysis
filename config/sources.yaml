@@ -5,10 +5,10 @@ schema_version: 1
 sources:
   text_local:
     adapter: osiris_analysis.sources.text_local
-    description: "Lokalne PSP/OSP, portale gmin, urzędy — tekst."
+    description: "Kuratorskie cytowania PSP w prasie, media lokalne i ESPI. Bez masowego scrapingu."
     time_zone_policy: "per_source_documented"
     cluster: null
-    status: stub
+    status: curated
 
   gios_air_quality:
     adapter: osiris_analysis.sources.gios_air_quality

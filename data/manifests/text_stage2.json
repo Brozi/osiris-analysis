@@ -1,0 +1,22 @@
+{
+  "stage": 2,
+  "retrieved_utc": "2026-12-04T21:30:00Z",
+  "note": "Pełnych HTML nie archiwizowano. Manifest obejmuje kuratorski YAML i małe CSV wyników.",
+  "files": [
+    {
+      "path": "text_sources.yaml",
+      "bytes": 16095,
+      "sha256": "2b9304d509be46a25a786c0c1707603629c34cb46aad84da3d5c08dbbeeca918"
+    },
+    {
+      "path": "text_observations.csv",
+      "bytes": 11579,
+      "sha256": "3a3120ef7b717722bd1e8bb6f07946a3af6d57adf52331648542b8233cf5492c"
+    },
+    {
+      "path": "text_event_summary.csv",
+      "bytes": 3063,
+      "sha256": "74f2470e17cb3894a74c41c10be3a44b4f21605c4a421ae197f277e87246e120"
+    }
+  ]
+}
