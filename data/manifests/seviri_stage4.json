@@ -1,0 +1,8 @@
+{
+  "stage": 4,
+  "product_id": "LSA-502",
+  "package_zip_sha256": "e984bb3499a47b0206fc7cc64840c07f01f73c2569092bd2a9a104b5e4f7639c",
+  "package_tar_zst_sha256": "e1d34e777108833f2ee58611f889309aa9ec859260aeeffc2051de6e10897203",
+  "cyfronet_path": "/net/pr2/projects/plgrid/plggziolko/osiris-analysis/raw/seviri/seviri_historical_package",
+  "summary_csv": "results/seviri_event_summary.csv"
+}

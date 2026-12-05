@@ -26,10 +26,11 @@ sources:
 
   seviri:
     adapter: osiris_analysis.sources.seviri
-    description: "Meteosat SEVIRI FRP (EUMETSAT)."
-    time_zone_policy: UTC
+    description: "LSA SAF MSG FRP-PIXEL (LSA-502), paczka 10 zdarzeń na storage zespołu."
+    time_zone_policy: "slot_start_UTC_scan_10_to_13_min_later"
+    product_id: LSA-502
     cluster: ares
-    status: stub
+    status: packaged
 
   mtg_fci:
     adapter: osiris_analysis.sources.mtg_fci
