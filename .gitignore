@@ -227,3 +227,5 @@ data/all-firms.csv
 
 data/s3_frp
 data/s3_frp/*
+out/s2_cutouts
+out/s2_cutouts/*
