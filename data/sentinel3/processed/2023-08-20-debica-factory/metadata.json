@@ -1,0 +1,38 @@
+{
+ "event": {
+  "event_id": "2023-08-20-debica-factory",
+  "name": "Firma Oponiarska Debica",
+  "country": "PL",
+  "latitude": 50.044,
+  "longitude": 21.388,
+  "event_start_utc": "2023-08-20T20:00:00Z",
+  "event_time_precision": "as_given",
+  "conservative_window_end_utc": "2023-08-21T00:00:00Z",
+  "extended_window_end_utc": "2023-08-21T08:00:00Z",
+  "search_window_start_utc": "2023-08-20T14:00:00Z",
+  "search_window_end_utc": "2023-08-21T08:00:00Z",
+  "thermal_module": true,
+  "test_case": false
+ },
+ "frp_archive_start": "2020-08-08T23:09:58Z",
+ "eum_nrt_start": "2021-01-01T00:00:00Z",
+ "primary_status": "overpass_outside_granule",
+ "data_completeness": "complete",
+ "n_catalog_frp_granules": 8,
+ "n_catalog_rbt_granules": 1,
+ "generated_utc": "2026-12-10T08:54:09Z",
+ "crs": "EPSG:4326 (lat, lon)",
+ "status_vocabulary": [
+  "positive_frp",
+  "valid_observation_no_frp",
+  "no_overpass_during_fire",
+  "overpass_outside_granule",
+  "cloud_obscured",
+  "invalid_or_low_quality_observation",
+  "product_missing_from_archive",
+  "source_not_available_for_event_date",
+  "download_failed",
+  "event_time_uncertain",
+  "not_evaluable"
+ ]
+}

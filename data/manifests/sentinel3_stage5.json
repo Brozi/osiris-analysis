@@ -1,0 +1,17 @@
+{
+  "stage": 5,
+  "product_id": "SL_2_FRP",
+  "package_zip_sha256": "a6e1486e3fdce4052da747ad6764c2a590afe059339decd39035e537c7156a68",
+  "cyfronet_path": "/net/pr2/projects/plgrid/plggziolko/osiris-analysis/raw/sentinel3/sentinel3_slstr_historical_package.zip",
+  "imported_tables": [
+    "data/sentinel3/event_status.csv",
+    "data/sentinel3/events.json",
+    "data/sentinel3/catalog_granules_all.csv",
+    "data/sentinel3/processed/*/granules.csv",
+    "data/sentinel3/processed/*/valid_observations.csv",
+    "data/sentinel3/processed/*/thermal_anomaly.csv",
+    "data/sentinel3/processed/*/frp_observations.csv"
+  ],
+  "matrix_csv": "results/sentinel3_event_matrix.csv",
+  "metrics_json": "results/sentinel3_metrics.json"
+}

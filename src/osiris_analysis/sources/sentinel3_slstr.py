@@ -8,6 +8,8 @@ from osiris_analysis.sources.base import SourceAdapter
 
 
 class Sentinel3SlstrAdapter(SourceAdapter):
+    """Czyta przetworzoną macierz SLSTR. Nie pobiera granulek."""
+
     source_family = "sentinel3_slstr"
 
     def fetch_observations(self, event: HistoricalEvent) -> Iterable[Observation]:

@@ -1,0 +1,11 @@
+event_id,window_basis,fire_window_start_utc,fire_window_end_utc,extended_window_end_utc,observable_during_fire,detected_during_fire,post_fire_observation,post_fire_thermal_candidate,primary_status,official_frp_detection,positive_frp_observations,nearest_frp_distance_km,lead_time_minutes,frp_products_found,frp_products_downloaded,frp_valid_observations,l1b_products_found,l1b_products_downloaded,l1b_valid_observations
+2024-05-12-mirbud-marywilska44,assumed,2024-05-12T01:30:00Z,2024-05-12T05:30:00Z,2024-05-12T13:30:00Z,false,not_evaluable,true,false,no_overpass_during_fire,false,0,,,18,14,1,6,6,4
+2025-07-20-anser-sochaczew,assumed,2025-07-20T12:15:00Z,2025-07-20T16:15:00Z,2025-07-21T00:15:00Z,false,not_evaluable,true,not_evaluable,no_overpass_during_fire,false,0,,,15,11,2,5,0,0
+2023-08-20-debica-factory,assumed,2023-08-20T20:00:00Z,2023-08-21T00:00:00Z,2023-08-21T08:00:00Z,false,not_evaluable,false,not_evaluable,no_overpass_during_fire,false,0,,,9,8,1,1,1,1
+2022-10-20-tarczynski-ujezdziec,assumed,2022-10-20T13:36:00Z,2022-10-20T17:36:00Z,2022-10-21T01:36:00Z,false,not_evaluable,true,false,no_overpass_during_fire,false,0,,,15,12,1,3,3,3
+2019-01-04-pfleiderer-baruth,assumed,2019-01-04T22:38:00Z,2019-01-05T02:38:00Z,2019-01-05T10:38:00Z,unknown,not_evaluable,true,false,source_not_available_for_event_date,false,0,,,0,0,0,6,1,1
+2025-06-18-wielton-wielun,assumed,2025-06-17T22:41:00Z,2025-06-18T02:41:00Z,2025-06-18T10:41:00Z,false,not_evaluable,true,false,no_overpass_during_fire,false,0,,,16,12,1,4,4,3
+2026-02-27-agromet-luban,assumed,2026-02-27T17:20:00Z,2026-02-27T21:20:00Z,2026-02-28T05:20:00Z,true,false,false,not_evaluable,observable_no_detection,false,0,,,8,6,1,2,0,0
+2017-11-09-amica-wronki,unknown,,,,unknown,not_evaluable,false,not_evaluable,source_not_available_for_event_date,false,0,,,0,0,0,2,0,0
+2020-07-21-stelmet-zielona-gora,assumed,2020-07-21T19:00:00Z,2020-07-21T23:00:00Z,2020-07-22T07:00:00Z,unknown,not_evaluable,false,not_evaluable,source_not_available_for_event_date,false,0,,,0,0,0,2,0,0
+2025-06-29-lpp-bucharest-west,unknown,,,,unknown,not_evaluable,false,not_evaluable,event_time_uncertain,false,0,,,14,12,0,2,2,2

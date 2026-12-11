@@ -42,10 +42,11 @@ sources:
 
   sentinel3_slstr:
     adapter: osiris_analysis.sources.sentinel3_slstr
-    description: "Sentinel-3 SLSTR active fire / FRP."
+    description: "Sentinel-3 SLSTR FRP NTC. Okno pożaru start+4 h, rozszerzone start+12 h."
     time_zone_policy: UTC
+    product_id: SL_2_FRP
     cluster: ares
-    status: stub
+    status: packaged
 
   firms:
     adapter: osiris_analysis.sources.firms

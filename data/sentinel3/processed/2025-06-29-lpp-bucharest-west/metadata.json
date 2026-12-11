@@ -1,0 +1,39 @@
+{
+ "event": {
+  "event_id": "2025-06-29-lpp-bucharest-west",
+  "name": "LPP, CTPark Bucharest West",
+  "country": "RO",
+  "latitude": 44.47552,
+  "longitude": 25.81792,
+  "event_start_utc": "",
+  "event_time_precision": "unknown",
+  "event_time_note": "niepewny; no classic lead time without confirmed event_start_utc; all overpasses in search window recorded.",
+  "conservative_window_end_utc": "",
+  "extended_window_end_utc": "",
+  "search_window_start_utc": "2025-06-29T08:00:00Z",
+  "search_window_end_utc": "2025-06-30T08:00:00Z",
+  "thermal_module": true,
+  "test_case": true
+ },
+ "frp_archive_start": "2020-08-08T23:09:58Z",
+ "eum_nrt_start": "2021-01-01T00:00:00Z",
+ "primary_status": "event_time_uncertain",
+ "data_completeness": "complete",
+ "n_catalog_frp_granules": 12,
+ "n_catalog_rbt_granules": 2,
+ "generated_utc": "2026-12-10T08:54:09Z",
+ "crs": "EPSG:4326 (lat, lon)",
+ "status_vocabulary": [
+  "positive_frp",
+  "valid_observation_no_frp",
+  "no_overpass_during_fire",
+  "overpass_outside_granule",
+  "cloud_obscured",
+  "invalid_or_low_quality_observation",
+  "product_missing_from_archive",
+  "source_not_available_for_event_date",
+  "download_failed",
+  "event_time_uncertain",
+  "not_evaluable"
+ ]
+}

@@ -1,0 +1,1 @@
+event_id,product_id,satellite,observation_utc,asset_latitude,asset_longitude,pixel_id,pixel_latitude,pixel_longitude,distance_to_asset_km,frp_mw,frp_uncertainty_mw,fire_confidence,fire_class,cloud_flag,quality_flags,view,view_zenith_angle,solar_zenith_angle,scan_position,pixel_area_km2,within_10km,dynamic_radius_km,within_dynamic_radius,detection_channel,source_file,notes

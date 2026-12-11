@@ -1,0 +1,39 @@
+{
+ "event": {
+  "event_id": "2020-07-21-stelmet-zielona-gora",
+  "name": "Stelmet, Zielona Gora",
+  "country": "PL",
+  "latitude": 51.959,
+  "longitude": 15.553,
+  "event_start_utc": "2020-07-21T19:00:00Z",
+  "event_time_precision": "approximate",
+  "event_time_note": "okolo 2020-07-21T19:00:00Z (approximate)",
+  "conservative_window_end_utc": "2020-07-21T23:00:00Z",
+  "extended_window_end_utc": "2020-07-22T07:00:00Z",
+  "search_window_start_utc": "2020-07-21T13:00:00Z",
+  "search_window_end_utc": "2020-07-22T07:00:00Z",
+  "thermal_module": false,
+  "test_case": false
+ },
+ "frp_archive_start": "2020-08-08T23:09:58Z",
+ "eum_nrt_start": "2021-01-01T00:00:00Z",
+ "primary_status": "source_not_available_for_event_date",
+ "data_completeness": "no_frp_product",
+ "n_catalog_frp_granules": 0,
+ "n_catalog_rbt_granules": 2,
+ "generated_utc": "2026-12-10T08:54:09Z",
+ "crs": "EPSG:4326 (lat, lon)",
+ "status_vocabulary": [
+  "positive_frp",
+  "valid_observation_no_frp",
+  "no_overpass_during_fire",
+  "overpass_outside_granule",
+  "cloud_obscured",
+  "invalid_or_low_quality_observation",
+  "product_missing_from_archive",
+  "source_not_available_for_event_date",
+  "download_failed",
+  "event_time_uncertain",
+  "not_evaluable"
+ ]
+}

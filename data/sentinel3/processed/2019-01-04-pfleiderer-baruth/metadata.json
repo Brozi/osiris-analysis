@@ -1,0 +1,38 @@
+{
+ "event": {
+  "event_id": "2019-01-04-pfleiderer-baruth",
+  "name": "Pfleiderer, Baruth",
+  "country": "DE",
+  "latitude": 52.075603,
+  "longitude": 13.515886,
+  "event_start_utc": "2019-01-04T22:38:00Z",
+  "event_time_precision": "as_given",
+  "conservative_window_end_utc": "2019-01-05T02:38:00Z",
+  "extended_window_end_utc": "2019-01-05T10:38:00Z",
+  "search_window_start_utc": "2019-01-04T16:38:00Z",
+  "search_window_end_utc": "2019-01-05T10:38:00Z",
+  "thermal_module": false,
+  "test_case": true
+ },
+ "frp_archive_start": "2020-08-08T23:09:58Z",
+ "eum_nrt_start": "2021-01-01T00:00:00Z",
+ "primary_status": "source_not_available_for_event_date",
+ "data_completeness": "no_frp_product",
+ "n_catalog_frp_granules": 0,
+ "n_catalog_rbt_granules": 6,
+ "generated_utc": "2026-12-10T08:54:09Z",
+ "crs": "EPSG:4326 (lat, lon)",
+ "status_vocabulary": [
+  "positive_frp",
+  "valid_observation_no_frp",
+  "no_overpass_during_fire",
+  "overpass_outside_granule",
+  "cloud_obscured",
+  "invalid_or_low_quality_observation",
+  "product_missing_from_archive",
+  "source_not_available_for_event_date",
+  "download_failed",
+  "event_time_uncertain",
+  "not_evaluable"
+ ]
+}

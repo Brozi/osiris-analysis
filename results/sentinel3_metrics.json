@@ -1,0 +1,18 @@
+{
+  "n_events": 10,
+  "operational_recall": {
+    "numerator": 0,
+    "denominator": 10,
+    "value": 0.0
+  },
+  "conditional_recall": {
+    "numerator": 0,
+    "denominator": 1,
+    "value": 0.0
+  },
+  "observability_rate": {
+    "numerator": 1,
+    "denominator": 10,
+    "value": 0.1
+  }
+}
